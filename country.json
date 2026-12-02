@@ -1,0 +1,406 @@
+{
+  "name": "Monaco",
+  "slug": "monaco",
+  "iso2": "MC",
+  "accent": "#CE1126",
+  "capital": "Monaco",
+  "officialName": "Principality of Monaco",
+  "tagline": "Monaco government departments under the Prince and the Minister of State",
+  "population": "≈39,000",
+  "departmentsOnline": 6,
+  "languages": [
+    "French"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Health steps written for the Department of Social Affairs and Health",
+    "Schools pointed at the Direction de l'Éducation Nationale, not a copied education ministry",
+    "Quartier routing inside the single commune of Monaco"
+  ],
+  "priorityServices": [
+    "social-affairs-health",
+    "national-education",
+    "finance-economy",
+    "interior",
+    "equipment-environment",
+    "external-relations"
+  ],
+  "nationalFocus": "Sending health, school, and residency files to the Monaco department or directorate that actually holds them.",
+  "geo": {
+    "levels": [
+      "Commune",
+      "Quartier",
+      "Sector"
+    ],
+    "regions": [
+      {
+        "name": "Monaco-Ville",
+        "districts": [
+          {
+            "name": "Le Rocher",
+            "areas": [
+              "Palais",
+              "Cathédrale",
+              "Place du Palais"
+            ]
+          },
+          {
+            "name": "Fontvieille",
+            "areas": [
+              "Port de Fontvieille",
+              "Stade Louis II",
+              "Héliport"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Monte-Carlo",
+        "districts": [
+          {
+            "name": "Monte-Carlo",
+            "areas": [
+              "Casino",
+              "Carré d'Or",
+              "Saint-Roman"
+            ]
+          },
+          {
+            "name": "Larvotto",
+            "areas": [
+              "Larvotto",
+              "Grimaldi Forum",
+              "Plage"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "La Condamine",
+        "districts": [
+          {
+            "name": "La Condamine",
+            "areas": [
+              "Port Hercule",
+              "Place d'Armes",
+              "Rue Grimaldi"
+            ]
+          },
+          {
+            "name": "Les Moneghetti",
+            "areas": [
+              "Moneghetti",
+              "Boulevard de Belgique",
+              "Jardin Exotique edge"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Constitutional hereditary principality. The Sovereign Prince is head of state. The Minister of State leads the Council of Government.",
+  "executive": "Sovereign Prince Albert II is head of state. Minister of State Christophe Mirmand has led the Council of Government since 21 July 2025. Verified 2 December 2026.",
+  "repoDescription": "Monaco citizen desk for Minister of State Christophe Mirmand's Council of Government, the Department of Social Affairs and Health, and the Direction de l'Éducation Nationale.",
+  "sources": [
+    "https://www.gouv.mc/",
+    "https://en.wikipedia.org/wiki/Politics_of_Monaco"
+  ],
+  "ministries": [
+    {
+      "slug": "social-affairs-health",
+      "name": "Department of Social Affairs and Health",
+      "icon": "Stethoscope",
+      "description": "Social Affairs and Health runs public health insurance, the Princess Grace Hospital relationship, and social benefits.",
+      "services": [
+        {
+          "name": "Health insurance registration",
+          "description": "A resident registers with the public health-insurance scheme Residents of Monaco file this with Department of Social Affairs and Health."
+        },
+        {
+          "name": "Reimbursement claim",
+          "description": "A patient files a care reimbursement Residents of Monaco file this with Department of Social Affairs and Health."
+        },
+        {
+          "name": "Social benefit file",
+          "description": "A household opens a social benefit file Residents of Monaco file this with Department of Social Affairs and Health."
+        }
+      ],
+      "commonIssues": [
+        "In Monaco, which counter accepts Health insurance registration when the applicant lives outside the main city",
+        "A Reimbursement claim file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Social benefit file after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Health insurance registration packet, matching the civil identity record.",
+        "Scan Reimbursement claim supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Health insurance registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident registers with the public health-insurance scheme Residents of Monaco file this with Department of Social Affairs and Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Health insurance registration form must match the identity document Monaco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Health insurance registration at Department of Social Affairs and Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "national-education",
+      "name": "Direction de l'Éducation Nationale, de la Jeunesse et des Sports",
+      "icon": "GraduationCap",
+      "description": "This directorate, not a separate ministry, runs public schools, youth services, and sport in the principality.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Parents seek a place in a public school Residents of Monaco file this with Direction de l'Éducation Nationale, de la Jeunesse et des Sports."
+        },
+        {
+          "name": "School certificate",
+          "description": "A pupil requests a school certificate Residents of Monaco file this with Direction de l'Éducation Nationale, de la Jeunesse et des Sports."
+        },
+        {
+          "name": "Sports licence",
+          "description": "A club asks how a sports licence is recorded Residents of Monaco file this with Direction de l'Éducation Nationale, de la Jeunesse et des Sports."
+        }
+      ],
+      "commonIssues": [
+        "In Monaco, which counter accepts School place when the applicant lives outside the main city",
+        "A School certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Sports licence after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School place packet, matching the civil identity record.",
+        "Scan School certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Monaco file this with Direction de l'Éducation Nationale, de la Jeunesse et des Sports."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School place form must match the identity document Monaco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School place at Direction de l'Éducation Nationale, de la Jeunesse et des Sports and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance-economy",
+      "name": "Department of Finance and Economy",
+      "icon": "Banknote",
+      "description": "Finance and Economy covers the budget, economic statistics, and business conditions.",
+      "services": [
+        {
+          "name": "Business start file",
+          "description": "A person asks which file is required to start an activity Residents of Monaco file this with Department of Finance and Economy."
+        },
+        {
+          "name": "Budget notice",
+          "description": "A resident reads a published budget notice Residents of Monaco file this with Department of Finance and Economy."
+        },
+        {
+          "name": "Economic authorization",
+          "description": "A firm asks which economic authorization an activity needs Residents of Monaco file this with Department of Finance and Economy."
+        }
+      ],
+      "commonIssues": [
+        "In Monaco, which counter accepts Business start file when the applicant lives outside the main city",
+        "A Budget notice file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Economic authorization after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Business start file packet, matching the civil identity record.",
+        "Scan Budget notice supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Business start file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person asks which file is required to start an activity Residents of Monaco file this with Department of Finance and Economy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Business start file form must match the identity document Monaco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Business start file at Department of Finance and Economy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Department of the Interior",
+      "icon": "Shield",
+      "description": "The Interior covers public security, civil status, and residency cards Residents of Monaco use Department of the Interior for this work.",
+      "services": [
+        {
+          "name": "Residency card",
+          "description": "A resident applies for or renews a residency card Residents of Monaco file this with Department of the Interior."
+        },
+        {
+          "name": "Civil status certificate",
+          "description": "A person requests a civil-status certificate Residents of Monaco file this with Department of the Interior."
+        },
+        {
+          "name": "Police report",
+          "description": "A resident asks for a police report number Residents of Monaco file this with Department of the Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Monaco, which counter accepts Residency card when the applicant lives outside the main city",
+        "A Civil status certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Police report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Residency card packet, matching the civil identity record.",
+        "Scan Civil status certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Residency card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident applies for or renews a residency card Residents of Monaco file this with Department of the Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Residency card form must match the identity document Monaco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Residency card at Department of the Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "equipment-environment",
+      "name": "Department of Equipment, Environment and Urban Planning",
+      "icon": "Building2",
+      "description": "Equipment, Environment and Urban Planning covers building permits and public works.",
+      "services": [
+        {
+          "name": "Building permit",
+          "description": "An owner applies for a building permit Residents of Monaco file this with Department of Equipment, Environment and Urban Planning."
+        },
+        {
+          "name": "Public works notice",
+          "description": "A quartier reads a public-works notice Residents of Monaco file this with Department of Equipment, Environment and Urban Planning."
+        },
+        {
+          "name": "Environment query",
+          "description": "A project asks whether an environment review is required Residents of Monaco file this with Department of Equipment, Environment and Urban Planning."
+        }
+      ],
+      "commonIssues": [
+        "In Monaco, which counter accepts Building permit when the applicant lives outside the main city",
+        "A Public works notice file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Environment query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Building permit packet, matching the civil identity record.",
+        "Scan Public works notice supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Building permit",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An owner applies for a building permit Residents of Monaco file this with Department of Equipment, Environment and Urban Planning."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Building permit form must match the identity document Monaco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Building permit at Department of Equipment, Environment and Urban Planning and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "external-relations",
+      "name": "Department of External Relations and Cooperation",
+      "icon": "Globe",
+      "description": "External Relations issues passports and handles the principality's foreign relations.",
+      "services": [
+        {
+          "name": "Passport application",
+          "description": "Citizens apply for a Monegasque passport Residents of Monaco file this with Department of External Relations and Cooperation."
+        },
+        {
+          "name": "Consular paper",
+          "description": "A citizen abroad asks which consular paper is required Residents of Monaco file this with Department of External Relations and Cooperation."
+        },
+        {
+          "name": "Treaty query",
+          "description": "A firm asks which office confirms a treaty obligation Residents of Monaco file this with Department of External Relations and Cooperation."
+        }
+      ],
+      "commonIssues": [
+        "In Monaco, which counter accepts Passport application when the applicant lives outside the main city",
+        "A Consular paper file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Treaty query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Passport application packet, matching the civil identity record.",
+        "Scan Consular paper supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Passport application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Citizens apply for a Monegasque passport Residents of Monaco file this with Department of External Relations and Cooperation."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Passport application form must match the identity document Monaco already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Passport application at Department of External Relations and Cooperation and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
